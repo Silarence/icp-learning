@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICP Algorithm — 3D Registration Interactive Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <script>MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},startup:{typeset:false}};</script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script type="module" crossorigin src="./assets/index-SjpvfCC6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C9xW6jbv.css">
+</head>
+<body>
+  <div class="progress-bar" id="progress-bar"></div>
+  <div class="particle-bg" id="particle-bg"></div>
+  <div class="app-layout">
+    <nav class="sidebar glass" id="sidebar">
+      <div class="sidebar-header">
+        <h1 class="gradient-text">ICP 算法</h1>
+        <div class="subtitle" data-i18n="site-subtitle">交互式教学指南</div>
+      </div>
+      <ul class="nav-list" id="nav-list">
+        <li><button class="nav-link active" data-page="home"><span class="nav-icon">🏠</span> <span data-i18n="nav-home">首页</span></button></li>
+        <li class="nav-group-label" data-i18n="nav-part1">Part I: 基础</li>
+        <li><button class="nav-link" data-page="ch0-point-cloud"><span class="nav-icon">☁️</span> <span data-i18n="nav-ch0">什么是点云</span></button></li>
+        <li><button class="nav-link" data-page="ch1-vectors"><span class="nav-icon">📐</span> <span data-i18n="nav-ch1">向量与变换</span></button></li>
+        <li><button class="nav-link" data-page="ch2-rotations"><span class="nav-icon">🔄</span> <span data-i18n="nav-ch2">旋转表示</span></button></li>
+        <li class="nav-group-label" data-i18n="nav-part2">Part II: 算法</li>
+        <li><button class="nav-link" data-page="ch3-icp"><span class="nav-icon">⚙️</span> <span data-i18n="nav-ch3">ICP算法</span></button></li>
+        <li><button class="nav-link" data-page="ch4-svd"><span class="nav-icon">📊</span> <span data-i18n="nav-ch4">SVD推导</span></button></li>
+        <li><button class="nav-link" data-page="ch5-convergence"><span class="nav-icon">📈</span> <span data-i18n="nav-ch5">收敛性</span></button></li>
+        <li class="nav-group-label" data-i18n="nav-part3">Part III: 实践</li>
+        <li><button class="nav-link" data-page="ch6-variants"><span class="nav-icon">🧩</span> <span data-i18n="nav-ch6">变体扩展</span></button></li>
+        <li><button class="nav-link" data-page="ch7-lab"><span class="nav-icon">🎮</span> <span data-i18n="nav-ch7">实验室</span></button></li>
+        <li><button class="nav-link" data-page="ch8-code"><span class="nav-icon">💻</span> <span data-i18n="nav-ch8">代码走读</span></button></li>
+        <li><button class="nav-link" data-page="references"><span class="nav-icon">📚</span> <span data-i18n="nav-refs">参考文献</span></button></li>
+      </ul>
+    </nav>
+
+    <main class="main-content">
+      <div class="topbar">
+        <button class="tool-btn glass" id="theme-toggle" data-i18n="theme-toggle">🌓 主题</button>
+        <button class="tool-btn glass" id="lang-toggle">English</button>
+      </div>
+      <div class="page-transition" id="page-container">
+        <!-- 由路由动态加载 -->
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
